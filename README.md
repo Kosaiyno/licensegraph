@@ -159,4 +159,3 @@ The contract itself may be invoked directly through the GenLayer tooling used to
 ## License
 
 The deployed contract's distribution policy is proprietary. This repository's public source availability does not itself grant a redistribution or modification license. The repository license file is intentionally explicit about that status. It must not be interpreted as evidence that the deployed contract's own legal license terms are MIT or that the contract is an open-source license notice.
-
